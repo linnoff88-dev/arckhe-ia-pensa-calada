@@ -63,14 +63,14 @@ ia-pensa-calada/
 - **Who does it:** 🧠 You.
 
 ```bash
-mkdir -p ~/projetos/ia-pensa-calada/kit/dados ~/projetos/ia-pensa-calada/exemplos/execucoes ~/projetos/ia-pensa-calada/tests
+mkdir -p ~/projetos/arckhe-ia-pensa-calada/kit/dados ~/projetos/arckhe-ia-pensa-calada/exemplos/execucoes ~/projetos/arckhe-ia-pensa-calada/tests
 cd ~/projetos/ia-pensa-calada
 touch kit/__init__.py tests/__init__.py
 ```
 
 **Check:** `ls kit exemplos tests` → shows `dados`, `execucoes`, and both `__init__.py` files.
 
-> **Shortcut:** If you just want the finished kit, use `git clone https://github.com/inematds/ia-pensa-calada`, skip to step 9, and verify it with step 8.
+> **Shortcut:** If you just want the finished kit, use `git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada`, skip to step 9, and verify it with step 8.
 
 ### Step 2 — The data and its sources (`kit/dados/*.json`)
 
@@ -289,8 +289,8 @@ The kit runs on demand. To check every delivery automatically, call `verifica` a
 
 - Change monitor A’s `PALAVRAS_SUSPEITAS` list to see how easily it still makes mistakes.
 - Add a rule that catches case r6 (writing to data that should be read-only) and a test for it.
-- Continue with these guides on [autonomy levels](https://inematds.github.io/niveis-autonomia/guia/), [control at level 6](https://inematds.github.io/controle-al6/guia/), [AI governance](https://inematds.github.io/governanca-ia/guia/), and [AI under your control](https://inematds.github.io/ia-sob-seu-controle/guia/).
+- Continue with these guides on [autonomy levels](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/), [control at level 6](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/), [AI governance](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/), and [AI under your control](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/).
 
 ---
 
-Free at [inema.club](https://inema.club). MIT License.
+Free at [arckhe](https://arckhe). MIT License.

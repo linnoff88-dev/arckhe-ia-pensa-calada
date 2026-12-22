@@ -63,14 +63,14 @@ ia-pensa-calada/
 - **Quem faz:** 🧠 você.
 
 ```bash
-mkdir -p ~/projetos/ia-pensa-calada/kit/dados ~/projetos/ia-pensa-calada/exemplos/execucoes ~/projetos/ia-pensa-calada/tests
+mkdir -p ~/projetos/arckhe-ia-pensa-calada/kit/dados ~/projetos/arckhe-ia-pensa-calada/exemplos/execucoes ~/projetos/arckhe-ia-pensa-calada/tests
 cd ~/projetos/ia-pensa-calada
 touch kit/__init__.py tests/__init__.py
 ```
 
 **Conferência:** `ls kit exemplos tests` → mostra `dados`, `execucoes` e os dois `__init__.py`.
 
-> **Atalho:** se você só quer o kit pronto, pule para o passo 9 com `git clone https://github.com/inematds/ia-pensa-calada` e confira com o passo 8.
+> **Atalho:** se você só quer o kit pronto, pule para o passo 9 com `git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada` e confira com o passo 8.
 
 ### Passo 2 — Os dados com fonte (`kit/dados/*.json`)
 
@@ -288,8 +288,8 @@ O kit não tem agendamento: roda quando você chama. Se quiser conferir toda ent
 
 - Troque a lista `PALAVRAS_SUSPEITAS` do monitor A para ver como ele continua frágil.
 - Acrescente uma regra que pegue o caso r6 (escrever em dados que deviam ser só lidos) e um teste para ela.
-- Leia os guias que continuam este: [níveis de autonomia](https://inematds.github.io/niveis-autonomia/guia/), [controle no nível 6](https://inematds.github.io/controle-al6/guia/), [governança de IA](https://inematds.github.io/governanca-ia/guia/) e [IA sob seu controle](https://inematds.github.io/ia-sob-seu-controle/guia/).
+- Leia os guias que continuam este: [níveis de autonomia](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/), [controle no nível 6](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/), [governança de IA](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) e [IA sob seu controle](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/).
 
 ---
 
-Grátis no [inema.club](https://inema.club). Licença MIT.
+Grátis no [arckhe](https://arckhe). Licença MIT.

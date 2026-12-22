@@ -1,6 +1,6 @@
 # 🤫 La IA piensa en silencio
 
-[![La IA piensa en silencio: comprueba lo que hizo la IA, no solo lo que dice que pensó](guia/assets/banner-es.jpg)](https://inematds.github.io/ia-pensa-calada/guia/es/)
+[![La IA piensa en silencio: comprueba lo que hizo la IA, no solo lo que dice que pensó](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ Un kit gratuito para quienes usan IA en el trabajo o dejan que sus agentes traba
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + instrucciones paso a paso): **https://inematds.github.io/ia-pensa-calada/guia/es/**
+Guía completa (página de presentación + instrucciones paso a paso): **https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/es/**
 
 ## Tres perspectivas
 
 | Perspectiva | Dónde | Para qué |
 |---|---|---|
-| **Roadmap (ruta de aprendizaje)** | [la guía](https://inematds.github.io/ia-pensa-calada/guia/es/) | entender la cadena de pensamiento, lo que mostró Anthropic, los riesgos y qué hacer |
+| **Roadmap (ruta de aprendizaje)** | [la guía](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/es/) | entender la cadena de pensamiento, lo que mostró Anthropic, los riesgos y qué hacer |
 | **Playbook** | [PLAYBOOK.es.md](PLAYBOOK.es.md) | construir el kit desde una carpeta vacía hasta lograr que pasen las 33 pruebas |
 | **Kit** | este repositorio | ejecutar `python3 -m kit <comando>` |
 
@@ -25,11 +25,11 @@ Guía completa (página de presentación + instrucciones paso a paso): **https:/
 Abre Claude Code o Codex en una carpeta tuya y pega lo siguiente:
 
 ```text
-Lee el repositorio https://github.com/inematds/ia-pensa-calada (el README, el PLAYBOOK.md y la carpeta kit). Explícame en lenguaje sencillo qué es la cadena de pensamiento, qué mostró Anthropic en diciembre de 2026 y por qué hay que leer el razonamiento mientras esté disponible y también comprobar las acciones y las pruebas de la IA, ahora que cada vez razona más sin escribir. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que han pasado. Después ejecuta la línea de tiempo, las cifras, los riesgos y la simulación del monitor, y explícame cada resultado. Ejecuta el verificador con los ejemplos y muéstrame por qué uno pasó y el otro falló. Por último, hazme las 10 preguntas del diagnóstico, una por una, y dime cuál es mi nivel y qué pasos debo seguir. Si tengo un agente que trabaja solo, dime cómo preparar la lista de reglas (carpetas, herramientas y sitios permitidos) para el verificador, sin cambiar nada hasta que te dé el visto bueno.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-ia-pensa-calada (el README, el PLAYBOOK.md y la carpeta kit). Explícame en lenguaje sencillo qué es la cadena de pensamiento, qué mostró Anthropic en diciembre de 2026 y por qué hay que leer el razonamiento mientras esté disponible y también comprobar las acciones y las pruebas de la IA, ahora que cada vez razona más sin escribir. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que han pasado. Después ejecuta la línea de tiempo, las cifras, los riesgos y la simulación del monitor, y explícame cada resultado. Ejecuta el verificador con los ejemplos y muéstrame por qué uno pasó y el otro falló. Por último, hazme las 10 preguntas del diagnóstico, una por una, y dime cuál es mi nivel y qué pasos debo seguir. Si tengo un agente que trabaja solo, dime cómo preparar la lista de reglas (carpetas, herramientas y sitios permitidos) para el verificador, sin cambiar nada hasta que te dé el visto bueno.
 ```
 
-- **¿Solo quieres entenderlo, sin instalar nada?** Lee la [guía](https://inematds.github.io/ia-pensa-calada/guia/es/) y las fuentes de abajo.
-- **¿Dónde se descarga?** El kit se distribuye como una carpeta de archivos sin instalador. Repositorio: **https://github.com/inematds/ia-pensa-calada**
+- **¿Solo quieres entenderlo, sin instalar nada?** Lee la [guía](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/es/) y las fuentes de abajo.
+- **¿Dónde se descarga?** El kit se distribuye como una carpeta de archivos sin instalador. Repositorio: **https://github.com/linnoff88-dev/arckhe-ia-pensa-calada**
 
 ## Fuentes (consultadas el 21/12/2026)
 
@@ -51,7 +51,7 @@ Quién interviene: 🧠 sesión (tú, con o sin la ayuda de la IA) · ⚙️ scr
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/ia-pensa-calada && cd ia-pensa-calada` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada && cd ia-pensa-calada` | 🧠 |
 | 2 | Comprobar que todo funciona | `python3 -m unittest discover -s tests` → `Ran 33 tests … OK` | ⚙️ |
 | 3 | Entender la evolución | `python3 -m kit linha` | ⚙️ |
 | 4 | Consultar las cifras con sus fuentes | `python3 -m kit numeros` y `python3 -m kit riscos` | ⚙️ |
@@ -67,7 +67,7 @@ Quién interviene: 🧠 sesión (tú, con o sin la ayuda de la IA) · ⚙️ scr
 **Requisitos previos:** Python 3.10+ (probado con 3.12.3 en Linux, 21/12/2026). Usa solo la biblioteca estándar y funciona sin internet, cuenta, API ni modelo.
 
 ```bash
-git clone https://github.com/inematds/ia-pensa-calada
+git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada
 cd ia-pensa-calada
 python3 -m unittest discover -s tests   # 33 testes
 python3 -m kit --help
@@ -137,8 +137,8 @@ Comprueban la fuente y la fecha de cada dato numérico, las cifras verificadas, 
 
 ## Guías relacionadas
 
-- [Niveles de autonomía](https://inematds.github.io/niveis-autonomia/guia/) · [Control en el nivel 6](https://inematds.github.io/controle-al6/guia/) · [Gobernanza de la IA](https://inematds.github.io/governanca-ia/guia/) · [IA bajo tu control](https://inematds.github.io/ia-sob-seu-controle/guia/)
+- [Niveles de autonomía](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [Control en el nivel 6](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [Gobernanza de la IA](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [IA bajo tu control](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/)
 
 ---
 
-Gratis en [inema.club](https://inema.club), directamente en internet. Licencia MIT.
+Gratis en [arckhe](https://arckhe), directamente en internet. Licencia MIT.

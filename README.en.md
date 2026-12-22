@@ -1,6 +1,6 @@
 # 🤫 AI Thinks Silently
 
-[![AI Thinks Silently: check what AI did, not just what it says it thought](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-pensa-calada/guia/en/)
+[![AI Thinks Silently: check what AI did, not just what it says it thought](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,13 +10,13 @@ A free kit for anyone who uses AI at work or lets agents work on their own. In D
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://inematds.github.io/ia-pensa-calada/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/en/**
 
 ## Three views
 
 | View | Where | Purpose |
 |---|---|---|
-| **Roadmap (learning path)** | [the guide](https://inematds.github.io/ia-pensa-calada/guia/en/) | Understand chain of thought, what Anthropic showed, the risks, and what to do |
+| **Roadmap (learning path)** | [the guide](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/en/) | Understand chain of thought, what Anthropic showed, the risks, and what to do |
 | **Playbook** | [PLAYBOOK.en.md](PLAYBOOK.en.md) | Build the kit from an empty folder until all 33 tests pass |
 | **Kit** | This repository | Run `python3 -m kit <comando>` |
 
@@ -25,11 +25,11 @@ Complete guide (landing page + walkthrough): **https://inematds.github.io/ia-pen
 Open Claude Code or Codex in a folder of your own and paste:
 
 ```text
-Read the repository at https://github.com/inematds/ia-pensa-calada (the README, PLAYBOOK.en.md, and the kit folder). Explain in plain language what chain of thought is, what Anthropic showed in December 2026, and why I need to read the reasoning while it is available and also check the AI’s actions and evidence, now that it increasingly reasons without writing it out. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the timeline, the figures, the risks, and the monitor simulation, and explain each result. Run the verifier on the examples and show me why one passed and the other failed. Finally, ask me the 10 diagnostic questions one at a time and tell me my level and next steps. If I have an agent that works on its own, tell me how to put together the list of rules (allowed folders, tools, and sites) for the verifier, without changing anything until I say yes.
+Read the repository at https://github.com/linnoff88-dev/arckhe-ia-pensa-calada (the README, PLAYBOOK.en.md, and the kit folder). Explain in plain language what chain of thought is, what Anthropic showed in December 2026, and why I need to read the reasoning while it is available and also check the AI’s actions and evidence, now that it increasingly reasons without writing it out. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then run the timeline, the figures, the risks, and the monitor simulation, and explain each result. Run the verifier on the examples and show me why one passed and the other failed. Finally, ask me the 10 diagnostic questions one at a time and tell me my level and next steps. If I have an agent that works on its own, tell me how to put together the list of rules (allowed folders, tools, and sites) for the verifier, without changing anything until I say yes.
 ```
 
-- **Just want to understand it without installing anything?** Read the [guide](https://inematds.github.io/ia-pensa-calada/guia/en/) and the sources below.
-- **Where can I download it?** The kit comes as a folder of files and requires no installer. Repository: **https://github.com/inematds/ia-pensa-calada**
+- **Just want to understand it without installing anything?** Read the [guide](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/en/) and the sources below.
+- **Where can I download it?** The kit comes as a folder of files and requires no installer. Repository: **https://github.com/linnoff88-dev/arckhe-ia-pensa-calada**
 
 ## Sources (accessed on 21/12/2026)
 
@@ -51,7 +51,7 @@ Who does what: 🧠 Session (you, with or without AI assistance) · ⚙️ Scrip
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/ia-pensa-calada && cd ia-pensa-calada` | 🧠 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada && cd ia-pensa-calada` | 🧠 |
 | 2 | Check that everything works | `python3 -m unittest discover -s tests` → `Ran 33 tests … OK` | ⚙️ |
 | 3 | Understand how models evolved | `python3 -m kit linha` | ⚙️ |
 | 4 | See the figures and their sources | `python3 -m kit numeros` and `python3 -m kit riscos` | ⚙️ |
@@ -67,7 +67,7 @@ Who does what: 🧠 Session (you, with or without AI assistance) · ⚙️ Scrip
 **Prerequisites:** Python 3.10+ (tested with 3.12.3 on Linux, 21/12/2026). Uses only the standard library and requires no internet connection, account, API, or model.
 
 ```bash
-git clone https://github.com/inematds/ia-pensa-calada
+git clone https://github.com/linnoff88-dev/arckhe-ia-pensa-calada
 cd ia-pensa-calada
 python3 -m unittest discover -s tests   # 33 testes
 python3 -m kit --help
@@ -137,8 +137,8 @@ The tests check that every item with a figure has a source and date, that the fi
 
 ## Related guides
 
-- [Levels of autonomy](https://inematds.github.io/niveis-autonomia/guia/) · [Control at level 6](https://inematds.github.io/controle-al6/guia/) · [AI governance](https://inematds.github.io/governanca-ia/guia/) · [AI under your control](https://inematds.github.io/ia-sob-seu-controle/guia/)
+- [Levels of autonomy](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [Control at level 6](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [AI governance](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/) · [AI under your control](https://linnoff88-dev.github.io/arckhe-ia-pensa-calada/guia/)
 
 ---
 
-Free online at [inema.club](https://inema.club). MIT license.
+Free online at [arckhe](https://arckhe). MIT license.
